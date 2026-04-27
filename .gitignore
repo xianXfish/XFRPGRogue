@@ -1,0 +1,92 @@
+# Unreal Engine Project
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Content/
+
+# Keep essential build scripts
+Build/*/
+!Build/**/*.cs
+
+# IDE
+.vs/
+.vscode/
+.idea/
+
+# Visual Studio junk
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Backups
+Backup/
+*_BuiltData.uasset
+
+# Ignore packaged builds
+Package/
+WindowsNoEditor/
+WindowsServer/
+
+# Build artifacts
+*.obj
+*.pdb
+*.exe
+*.dll
+*.lib
+*.app
+*.ipa
+*.dSYM
+*.apk
+*.aab
+
+# Generated project files
+*.xcodeproj
+*.xcworkspace
+
+# Packaged builds
+Builds/
+dist/
+Releases/
+StagedBuilds/
+WindowsNoEditor/
+Android/
+iOS/
+Linux/
+
+# Cache
+*.log
+*.tlog
+*.idb
+*.pch
+
+# Temporary
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Config (keep all)
+!Config/
+
+# Keep source and content
+!Source/
+!Content/
+!Plugins/
+
+# Plugin build outputs
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# Live Coding
+LiveCodingModules/
+
+# Shader cache
+*.ushadercache
+*.uasset.tmp
+*.umap.tmp
